@@ -1,0 +1,29 @@
+# Build directories
+/build/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Testing/
+CTestTestfile.cmake
+
+# IDEs & Editor Files
+.idea/
+.vscode/
+.vs/
+*.user
+*~
+*.swp
+
+# Binaries & objects
+*.exe
+*.out
+*.o
+*.obj
+*.ilk
+*.pdb
+
+# Accidental local build dirs
+**/cmake-build-*/
+
+# macOS system files
+.DS_Store
